@@ -1,0 +1,225 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.datasentry.app"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="29"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- VPN Service Permissions -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:6:5-67
+12-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+13-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:7:5-77
+13-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:7:22-74
+14    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+14-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:8:5-89
+14-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:8:22-86
+15    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+15-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:9:5-77
+15-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:9:22-74
+16
+17    <!-- App Usage Tracking Permissions -->
+18    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" />
+18-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:12:5-13:47
+18-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:12:22-75
+19    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+19-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:14:5-81
+19-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:14:22-78
+20
+21    <permission
+21-->[androidx.core:core:1.12.0] C:\Users\tanay\.gradle\caches\transforms-3\d1e4a685b1001794fbcfe4ee9c157a7e\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+22        android:name="com.datasentry.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+22-->[androidx.core:core:1.12.0] C:\Users\tanay\.gradle\caches\transforms-3\d1e4a685b1001794fbcfe4ee9c157a7e\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+23        android:protectionLevel="signature" />
+23-->[androidx.core:core:1.12.0] C:\Users\tanay\.gradle\caches\transforms-3\d1e4a685b1001794fbcfe4ee9c157a7e\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+24
+25    <uses-permission android:name="com.datasentry.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+25-->[androidx.core:core:1.12.0] C:\Users\tanay\.gradle\caches\transforms-3\d1e4a685b1001794fbcfe4ee9c157a7e\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+25-->[androidx.core:core:1.12.0] C:\Users\tanay\.gradle\caches\transforms-3\d1e4a685b1001794fbcfe4ee9c157a7e\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+26
+27    <application
+27-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:16:5-63:19
+28        android:allowBackup="true"
+28-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:17:9-35
+29        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+29-->[androidx.core:core:1.12.0] C:\Users\tanay\.gradle\caches\transforms-3\d1e4a685b1001794fbcfe4ee9c157a7e\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+30        android:dataExtractionRules="@xml/data_extraction_rules"
+30-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:18:9-65
+31        android:debuggable="true"
+32        android:extractNativeLibs="false"
+33        android:fullBackupContent="@xml/backup_rules"
+33-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:19:9-54
+34        android:icon="@android:drawable/sym_def_app_icon"
+34-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:20:9-58
+35        android:label="@string/app_name"
+35-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:21:9-41
+36        android:networkSecurityConfig="@xml/network_security_config"
+36-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:25:9-69
+37        android:roundIcon="@android:drawable/sym_def_app_icon"
+37-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:22:9-63
+38        android:supportsRtl="true"
+38-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:23:9-35
+39        android:testOnly="true"
+40        android:theme="@style/Theme.DataSentry" >
+40-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:24:9-48
+41
+42        <!-- Main Activity -->
+43        <activity
+43-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:29:9-39:20
+44            android:name="com.datasentry.app.MainActivity"
+44-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:30:13-41
+45            android:exported="true"
+45-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:31:13-36
+46            android:label="@string/app_name"
+46-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:32:13-45
+47            android:screenOrientation="portrait"
+47-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:33:13-49
+48            android:theme="@style/Theme.DataSentry" >
+48-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:34:13-52
+49            <intent-filter>
+49-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:35:13-38:29
+50                <action android:name="android.intent.action.MAIN" />
+50-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:36:17-69
+50-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:36:25-66
+51
+52                <category android:name="android.intent.category.LAUNCHER" />
+52-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:37:17-77
+52-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:37:27-74
+53            </intent-filter>
+54        </activity>
+55
+56        <!-- VPN Service -->
+57        <service
+57-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:42:9-53:19
+58            android:name="com.datasentry.app.DataSentryService"
+58-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:43:13-46
+59            android:exported="true"
+59-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:45:13-36
+60            android:foregroundServiceType="specialUse"
+60-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:46:13-55
+61            android:permission="android.permission.BIND_VPN_SERVICE" >
+61-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:44:13-69
+62            <intent-filter>
+62-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:47:13-49:29
+63                <action android:name="android.net.VpnService" />
+63-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:48:17-65
+63-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:48:25-62
+64            </intent-filter>
+65
+66            <property
+66-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:50:13-52:58
+67                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+67-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:51:17-76
+68                android:value="VPN traffic monitoring" />
+68-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:52:17-55
+69        </service>
+70
+71        <!-- Boot Completed Receiver -->
+72        <receiver
+72-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:56:9-62:20
+73            android:name="com.datasentry.app.receiver.BootCompletedReceiver"
+73-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:57:13-59
+74            android:exported="true" >
+74-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:58:13-36
+75            <intent-filter>
+75-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:59:13-61:29
+76                <action android:name="android.intent.action.BOOT_COMPLETED" />
+76-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:60:17-79
+76-->C:\Users\tanay\Downloads\DataSentry-main\DataSentry-main\app\src\main\AndroidManifest.xml:60:25-76
+77            </intent-filter>
+78        </receiver>
+79
+80        <activity
+80-->[androidx.compose.ui:ui-tooling-android:1.6.1] C:\Users\tanay\.gradle\caches\transforms-3\a7768de155330695684d9ae90feea401\transformed\jetified-ui-tooling-release\AndroidManifest.xml:23:9-25:39
+81            android:name="androidx.compose.ui.tooling.PreviewActivity"
+81-->[androidx.compose.ui:ui-tooling-android:1.6.1] C:\Users\tanay\.gradle\caches\transforms-3\a7768de155330695684d9ae90feea401\transformed\jetified-ui-tooling-release\AndroidManifest.xml:24:13-71
+82            android:exported="true" />
+82-->[androidx.compose.ui:ui-tooling-android:1.6.1] C:\Users\tanay\.gradle\caches\transforms-3\a7768de155330695684d9ae90feea401\transformed\jetified-ui-tooling-release\AndroidManifest.xml:25:13-36
+83        <activity
+83-->[androidx.compose.ui:ui-test-manifest:1.6.1] C:\Users\tanay\.gradle\caches\transforms-3\173befe764b4fcdb61e10d5ad380d40a\transformed\jetified-ui-test-manifest-1.6.1\AndroidManifest.xml:23:9-25:39
+84            android:name="androidx.activity.ComponentActivity"
+84-->[androidx.compose.ui:ui-test-manifest:1.6.1] C:\Users\tanay\.gradle\caches\transforms-3\173befe764b4fcdb61e10d5ad380d40a\transformed\jetified-ui-test-manifest-1.6.1\AndroidManifest.xml:24:13-63
+85            android:exported="true" />
+85-->[androidx.compose.ui:ui-test-manifest:1.6.1] C:\Users\tanay\.gradle\caches\transforms-3\173befe764b4fcdb61e10d5ad380d40a\transformed\jetified-ui-test-manifest-1.6.1\AndroidManifest.xml:25:13-36
+86
+87        <provider
+87-->[androidx.emoji2:emoji2:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\92ded70d295d6f2768a6f63264ad5000\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+88            android:name="androidx.startup.InitializationProvider"
+88-->[androidx.emoji2:emoji2:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\92ded70d295d6f2768a6f63264ad5000\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+89            android:authorities="com.datasentry.app.androidx-startup"
+89-->[androidx.emoji2:emoji2:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\92ded70d295d6f2768a6f63264ad5000\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+90            android:exported="false" >
+90-->[androidx.emoji2:emoji2:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\92ded70d295d6f2768a6f63264ad5000\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+91            <meta-data
+91-->[androidx.emoji2:emoji2:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\92ded70d295d6f2768a6f63264ad5000\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+92                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+92-->[androidx.emoji2:emoji2:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\92ded70d295d6f2768a6f63264ad5000\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+93                android:value="androidx.startup" />
+93-->[androidx.emoji2:emoji2:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\92ded70d295d6f2768a6f63264ad5000\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+94            <meta-data
+94-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\tanay\.gradle\caches\transforms-3\7921d4fc873006f165cec6d91d6e5aea\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+95                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+95-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\tanay\.gradle\caches\transforms-3\7921d4fc873006f165cec6d91d6e5aea\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+96                android:value="androidx.startup" />
+96-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\tanay\.gradle\caches\transforms-3\7921d4fc873006f165cec6d91d6e5aea\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+97            <meta-data
+97-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\241fb113cd4a6ff5872aea1280246c75\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+98                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\241fb113cd4a6ff5872aea1280246c75\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+99                android:value="androidx.startup" />
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\241fb113cd4a6ff5872aea1280246c75\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+100        </provider>
+101
+102        <service
+102-->[androidx.room:room-runtime:2.6.1] C:\Users\tanay\.gradle\caches\transforms-3\72616146986b29e55bbb83e3d42d6d2f\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+103            android:name="androidx.room.MultiInstanceInvalidationService"
+103-->[androidx.room:room-runtime:2.6.1] C:\Users\tanay\.gradle\caches\transforms-3\72616146986b29e55bbb83e3d42d6d2f\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+104            android:directBootAware="true"
+104-->[androidx.room:room-runtime:2.6.1] C:\Users\tanay\.gradle\caches\transforms-3\72616146986b29e55bbb83e3d42d6d2f\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+105            android:exported="false" />
+105-->[androidx.room:room-runtime:2.6.1] C:\Users\tanay\.gradle\caches\transforms-3\72616146986b29e55bbb83e3d42d6d2f\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+106
+107        <receiver
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\241fb113cd4a6ff5872aea1280246c75\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+108            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+108-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\241fb113cd4a6ff5872aea1280246c75\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+109            android:directBootAware="false"
+109-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\241fb113cd4a6ff5872aea1280246c75\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+110            android:enabled="true"
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\241fb113cd4a6ff5872aea1280246c75\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+111            android:exported="true"
+111-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\241fb113cd4a6ff5872aea1280246c75\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+112            android:permission="android.permission.DUMP" >
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\241fb113cd4a6ff5872aea1280246c75\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+113            <intent-filter>
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\241fb113cd4a6ff5872aea1280246c75\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+114                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\241fb113cd4a6ff5872aea1280246c75\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\241fb113cd4a6ff5872aea1280246c75\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+115            </intent-filter>
+116            <intent-filter>
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\241fb113cd4a6ff5872aea1280246c75\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+117                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+117-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\241fb113cd4a6ff5872aea1280246c75\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+117-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\241fb113cd4a6ff5872aea1280246c75\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+118            </intent-filter>
+119            <intent-filter>
+119-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\241fb113cd4a6ff5872aea1280246c75\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+120                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+120-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\241fb113cd4a6ff5872aea1280246c75\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+120-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\241fb113cd4a6ff5872aea1280246c75\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+121            </intent-filter>
+122            <intent-filter>
+122-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\241fb113cd4a6ff5872aea1280246c75\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+123                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+123-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\241fb113cd4a6ff5872aea1280246c75\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+123-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tanay\.gradle\caches\transforms-3\241fb113cd4a6ff5872aea1280246c75\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+124            </intent-filter>
+125        </receiver>
+126    </application>
+127
+128</manifest>
